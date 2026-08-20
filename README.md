@@ -59,9 +59,7 @@ https://github.com/irlcode/RFSD
 
 ## Репозиторий
 
-Ссылка на репозиторий:
-
-`ВСТАВИТЬ_ССЫЛКУ_НА_РЕПОЗИТОРИЙ`
+[rfsd-data-analysis](https://github.com/Kate-PSU/rfsd-data-analysis)
 
 ## Файлы
 
